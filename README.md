@@ -35,9 +35,9 @@ My site has **MedhAI**, an assistant that answers questions about my experience 
 
 ### 🧰 Tech I work with
 
-**Backend:** Java 17 · Spring Boot · Spring Security · Spring Data JPA · Hibernate · Microservices · REST
-**Frontend:** React · Next.js · TypeScript · Angular · Redux
-**AI & LLM:** RAG pipelines · Spring AI · Structured LLM output · Guardrails & fallbacks · OpenAI · Anthropic · Gemini · Groq · Ollama
+**Backend:** Java 17 · Spring Boot · Spring Security · Spring Data JPA · Hibernate · Microservices · REST<br/>
+**Frontend:** React · Next.js · TypeScript · Angular · Redux<br/>
+**AI & LLM:** RAG pipelines · Spring AI · Structured LLM output · Guardrails & fallbacks · OpenAI · Anthropic · Gemini · Groq · Ollama<br/>
 **Data & cloud:** PostgreSQL · Oracle · DynamoDB · Apache Kafka · AWS · Docker · Kubernetes · CI/CD
 
 ---
