@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I’m Madhu Koppu 👋</h1>
 
 <p align="center">
-  <b>Java Full Stack Engineer → Applied AI</b><br/>
+  <b>Java Full Stack Developer | Applied AI</b><br/>
   I build secure, scalable web products across full-stack engineering and applied AI.
 </p>
 
@@ -28,17 +28,18 @@ My site has **MedhAI**, an assistant that answers questions about my experience 
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**gatekeeper-mcp**](https://github.com/MadhuKoppu/gatekeeper-mcp) | MCP server that gates AI agent changes to Oracle Cloud with policy rules, risk scoring and human approval | Java · Spring Boot · Spring AI · PostgreSQL |
 | [**madhu-portfolio**](https://github.com/MadhuKoppu/madhu-portfolio) | The portfolio at madhukoppu.dev: grounded RAG assistant, live GitHub data, recruiter mode, private admin with cookieless analytics | Next.js · React · TypeScript · Upstash Redis |
-| [**medhai**](https://github.com/MadhuKoppu/medhai) | Multi-LLM career automation platform: job discovery, résumé tailoring, personalized outreach and application tracking | Python · LLMs |
+| [**medhai**](https://github.com/MadhuKoppu/medhai) | Multi-LLM desktop app for résumé tailoring, personalized outreach and application tracking | Python · LLMs |
 | [**order-pipeline-aws-emulator**](https://github.com/MadhuKoppu/order-pipeline-aws-emulator) | Spring Boot order pipeline (DynamoDB → SQS → S3) with an idempotent consumer and an LLM order-insight step | Java · Spring Boot · Spring AI · AWS |
 | [**qready-scanner**](https://github.com/MadhuKoppu/qready-scanner) | Zero-dependency post-quantum crypto readiness scanner that builds a CBOM and runs as a GitHub Action | JavaScript · Security |
 
 ### 🧰 Tech I work with
 
-**Backend:** Java 17 · Spring Boot · Spring Security · Spring Data JPA · Hibernate · Microservices · REST<br/>
+**Backend:** Java 17/21 · Spring Boot · Spring Security · Spring Data JPA · Hibernate · Microservices · REST<br/>
 **Frontend:** React · Next.js · TypeScript · Angular · Redux<br/>
-**AI & LLM:** RAG pipelines · Spring AI · Structured LLM output · Guardrails & fallbacks · OpenAI · Anthropic · Gemini · Groq · Ollama<br/>
-**Data & cloud:** PostgreSQL · Oracle · DynamoDB · Apache Kafka · AWS · Docker · Kubernetes · CI/CD
+**AI & LLM:** RAG pipelines · Spring AI · Model Context Protocol (MCP) · Structured LLM output · Guardrails & fallbacks · OpenAI · Anthropic · Gemini · Groq · Ollama<br/>
+**Data & cloud:** PostgreSQL · Oracle · DynamoDB · Apache Kafka · AWS · Oracle Cloud (OCI) · Docker · Kubernetes · CI/CD
 
 ---
 
