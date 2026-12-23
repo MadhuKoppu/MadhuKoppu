@@ -24,6 +24,29 @@ My site has **MedhAI**, an assistant that answers questions about my experience 
 - Now going deep on **applied AI**: retrieval, structured LLM output, guardrails and fallbacks
 - 📍 Nashville, TN · open to **Full Stack (Java/React)**, **AI Engineer** and **LLM Application Engineer** roles
 
+### 🌍 Open source
+
+I find bugs in widely used libraries, reproduce them, and send fixes with tests.
+
+**Merged**
+
+| Project | Fix |
+|---|---|
+| [**smithy-typescript**](https://github.com/smithy-lang/smithy-typescript/pull/2456)<br/>used by the AWS SDK for JavaScript | HTTP dates like `29-Apr-25` were read as 1925, and Wednesday and Saturday dates failed to parse |
+
+**In review**
+
+| Project | Fix |
+|---|---|
+| [**Spring Framework**](https://github.com/spring-projects/spring-framework/pull/37926) | Reading and writing files through Netty buffers fails on Windows with JDK 25 |
+| [**AWS CDK**](https://github.com/aws/aws-cdk/pull/40220) | Durations like 4.1 minutes put invalid values such as `PT4M5.999999999999971S` into CloudFormation templates |
+| [**Azure SDK for Java**](https://github.com/Azure/azure-sdk-for-java/pull/51811) | `UrlBuilder` crashes on IPv6 hosts such as `http://[::1]:8080` |
+| [**Microsoft Kiota Java**](https://github.com/microsoft/kiota-java/pull/2291) | Comparing periods such as 1 year and 1 month gives contradictory results |
+| [**IBM Java SDK Core**](https://github.com/IBM/java-sdk-core/pull/271) | Timestamps without a timezone only parse with exactly 3 fractional digits |
+| [**Snap Valdi**](https://github.com/Snapchat/Valdi/pull/263) | URL parameters containing `=` or `?` lose part of their value |
+
+[See all my open source pull requests →](https://github.com/search?q=author%3AMadhuKoppu+is%3Apr+-user%3AMadhuKoppu&type=pullrequests)
+
 ### 🛠️ Featured projects
 
 | Project | What it is | Stack |
